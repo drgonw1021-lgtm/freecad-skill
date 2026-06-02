@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+*.FCStd
+*.step
+*.stl
+.~lock.*
+*.bak
+node_modules/
+.venv/
+venv/
